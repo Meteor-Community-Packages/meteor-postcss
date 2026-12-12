@@ -13,10 +13,10 @@ Package.registerBuildPlugin({
     'tmeasday:check-npm-versions@1.0.2'
   ],
   npmDependencies: {
-    'source-map': '0.5.6',
+    'source-map': '0.5.7',
     'app-module-path': '2.2.0',
     'lru-cache': '6.0.0',
-    'micromatch': '4.0.4'
+    'micromatch': '4.0.8'
   },
   sources: [
     'plugin/minify-css.js'
